@@ -1,0 +1,50 @@
+
+/*comentario no CSS*/
+
+body{
+    background: rgb(7, 7, 7);
+    font-family: "Finlandica Headline", sans-serif;}
+
+#topo{
+    text-align: center; 
+    text-transform: uppercase;
+    color: rgb(255, 255, 255)
+    
+
+}
+
+
+
+h2{
+    color:rgb(255,255,255);
+    font-style: italic;
+    margin:50px;
+    border-style: dashed;
+}
+
+ ul {
+    margin: 20px;
+    padding: 20px ;
+    border: 10px solid rgb(112, 108, 108);
+    color: rgb(255, 255, 255);
+    font-size: 20px; 
+    list-style-type: circle;
+}
+ol{
+    margin: 20px;
+    padding: 20px ;
+    border: 10px solid rgb(112, 108, 108);
+    color: rgb(255, 255, 255);
+    font-size: 20px; 
+}
+
+img{
+    width: 700px;
+     
+}
+
+.colorir{
+    color: rgb(255,255,255);
+}
+
+
